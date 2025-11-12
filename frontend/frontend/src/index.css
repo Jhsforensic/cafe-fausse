@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fafafa;
+}
+
+.section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+nav.navbar {
+  display: flex;
+  justify-content: center;
+  background-color: #222;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #d4af37;
+}
+
+footer.footer {
+  background-color: #222;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
